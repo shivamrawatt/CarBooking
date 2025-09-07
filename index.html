@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Uttarakhand Car Rental | Explore The Hills</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="nav__header">
+          <div class="nav__logo">
+            <a href="#">UK RENTALS</a>
+          </div>
+          <div class="nav__menu__btn" id="menu-btn">
+            <i class="ri-menu-line"></i>
+          </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rent">Rent</a></li>
+          <li><a href="#ride">Ride</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav__btn">
+          <button class="btn">Book Now</button>
+        </div>
+      </nav>
+      <div class="header__container" id="home">
+        <h1>EXPLORE UTTARAKHAND WITH EASE</h1>
+        <form action="/">
+          <div class="input__group">
+            <label for="location">Pick up & Return location</label>
+            <input
+              type="text"
+              name="location"
+              id="location"
+              placeholder="Dehradun, Uttarakhand"
+            />
+          </div>
+          <div class="input__group">
+            <label for="start">Start</label>
+            <input
+              type="text"
+              name="start"
+              id="start"
+              placeholder="Sep 10, 08:00 AM"
+            />
+          </div>
+          <div class="input__group">
+            <label for="stop">Stop</label>
+            <input
+              type="text"
+              name="stop"
+              id="stop"
+              placeholder="Sep 12, 08:00 PM"
+            />
+          </div>
+          <button class="btn">
+            <i class="ri-search-line"></i>
+          </button>
+        </form>
+        <img src="assets/header.png" alt="header" />
+      </div>
+      <a href="#about" class="scroll__down">
+        <i class="ri-arrow-down-line"></i>
+      </a>
+    </header>
+
+    <section class="section__container range__container" id="about">
+      <h2 class="section__header">VEHICLES FOR HIMALAYAN ROADS</h2>
+      <div class="range__grid">
+        <div class="range__card">
+          <img src="assets/range-1.jpg" alt="range" />
+          <div class="range__details">
+            <h4>SEDANS</h4>
+            <a href="#"><i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+        <div class="range__card">
+          <img src="assets/range-2.jpg" alt="range" />
+          <div class="range__details">
+            <h4>SUVS & 4x4</h4>
+            <a href="#"><i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+        <div class="range__card">
+          <img src="assets/range-3.jpg" alt="range" />
+          <div class="range__details">
+            <h4>TRAVEL VANS</h4>
+            <a href="#"><i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+        <div class="range__card">
+          <img src="assets/range-4.jpg" alt="range" />
+          <div class="range__details">
+            <h4>ELECTRIC</h4>
+            <a href="#"><i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container location__container" id="rent">
+      <div class="location__image">
+        <img src="assets/location.png" alt="location" />
+      </div>
+      <div class="location__content">
+        <h2 class="section__header">CARS AVAILABLE ACROSS UTTARAKHAND</h2>
+        <p>
+          Whether you’re visiting <b>Haridwar, Rishikesh, Dehradun, Mussoorie,
+          Nainital, or Kedarnath</b>, we’ve got you covered. Book SUVs for
+          mountains, sedans for cities, or vans for family trips. Travel stress-free with
+          our reliable and local fleet.
+        </p>
+        <div class="location__btn">
+          <button class="btn">Find a Location</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="select__container" id="ride">
+      <h2 class="section__header">CHOOSE YOUR PERFECT RIDE</h2>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="select__card">
+              <img src="assets/select-1.png" alt="select" />
+              <div class="select__info">
+                <div class="select__info__card">
+                  <span><i class="ri-roadster-line"></i></span>
+                  <h4>7 <span>seats</span></h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-settings-5-line"></i></span>
+                  <h4>Manual</h4>
+                </div>
+                <div class="select__info__card">
+                  <span><i class="ri-signpost-line"></i></span>
+                  <h4>12 <span>km/l</span></h4>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Repeat more car slides for SUVs, jeeps, vans -->
+        </div>
+      </div>
+      <form action="/" class="select__form">
+        <div class="select__price">
+          <span><i class="ri-price-tag-3-line"></i></span>
+          <div><span id="select-price">2500</span> /day</div>
+        </div>
+        <div class="select__btns">
+          <button class="btn">View Details</button>
+          <button class="btn">Rent Now</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="section__container story__container">
+      <h2 class="section__header">TRAVEL STORIES FROM UTTARAKHAND</h2>
+      <div class="story__grid">
+        <div class="story__card">
+          <div class="story__date">
+            <span>10</span>
+            <div>
+              <p>April</p>
+              <p>2024</p>
+            </div>
+          </div>
+          <h4>Rishikesh to Kedarnath Road Trip</h4>
+          <p>
+            Experience the breathtaking drive from the holy city to the Himalayas with
+            powerful SUVs designed for the terrain.
+          </p>
+          <img src="assets/story-1.jpg" alt="story" />
+        </div>
+        <div class="story__card">
+          <div class="story__date">
+            <span>20</span>
+            <div>
+              <p>May</p>
+              <p>2024</p>
+            </div>
+          </div>
+          <h4>Nainital Lake Adventures</h4>
+          <p>
+            Families enjoy scenic drives through winding roads and cozy evenings near
+            the lake.
+          </p>
+          <img src="assets/story-2.jpg" alt="story" />
+        </div>
+        <div class="story__card">
+          <div class="story__date">
+            <span>05</span>
+            <div>
+              <p>June</p>
+              <p>2024</p>
+            </div>
+          </div>
+          <h4>Char Dham Yatra Journey</h4>
+          <p>
+            Our vehicles ensure a safe and comfortable trip across the sacred Char
+            Dham route.
+          </p>
+          <img src="assets/story-3.jpg" alt="story" />
+        </div>
+      </div>
+    </section>
+
+    <section class="download">
+      <div class="section__container download__container">
+        <div class="download__content">
+          <h2 class="section__header">BOOK RIDES ANYTIME</h2>
+          <div class="download__links">
+            <a href="#">
+              <img src="assets/apple.png" alt="apple" />
+            </a>
+            <a href="#">
+              <img src="assets/google.png" alt="google" />
+            </a>
+          </div>
+        </div>
+        <div class="download__image">
+          <img src="assets/download.png" alt="download" />
+        </div>
+      </div>
+    </section>
+
+    <section class="news" id="contact">
+      <div class="section__container news__container">
+        <h2 class="section__header">Stay updated on Uttarakhand travel deals.</h2>
+        <form action="/">
+          <input type="text" placeholder="Your email" />
+          <button class="btn">
+            <i class="ri-send-plane-fill"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <h4>Resources</h4>
+          <ul class="footer__links">
+            <li><a href="#">Travel Guide</a></li>
+            <li><a href="#">Road Conditions</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul class="footer__links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Career</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Product</h4>
+          <ul class="footer__links">
+            <li><a href="#">Book a Ride</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Features</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Follow Us</h4>
+          <ul class="footer__socials">
+            <li>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-twitter-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-linkedin-fill"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bar">
+        © 2024 Uttarakhand Car Rental. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
